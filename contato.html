@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contato | Atriare Consultoria Técnica Imobiliária</title>
+  <meta name="description" content="Solicite uma proposta para Quadros da NBR 12.721 ou documentação de incorporação e instituição de condomínio. Atendimento online em todo o Brasil." />
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="images/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
+  <meta name="theme-color" content="#f3f2ee" />
+  <!-- Prévia do link (WhatsApp, LinkedIn etc.): troque SEU-ENDERECO pelo endereço do site publicado -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="Atriare Consultoria Técnica Imobiliária" />
+  <meta property="og:title" content="Contato | Atriare Consultoria Técnica Imobiliária" />
+  <meta property="og:description" content="Solicite uma proposta para Quadros da NBR 12.721 ou documentação de incorporação e instituição de condomínio. Atendimento online em todo o Brasil." />
+  <meta property="og:image" content="https://atriareconsultoria.com.br/images/og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ================= CABEÇALHO ================= -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo" aria-label="Atriare — página inicial">
+        <strong>ATRIARE</strong><span>consultoria técnica imobiliária</span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="index.html">Início</a>
+        <a href="nbr-12721.html">NBR 12.721</a>
+        <a href="incorporacao-condominio.html">Incorporação e Condomínio</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="contato.html" class="nav__cta">Contato</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero hero--page contact-page">
+      <div class="container">
+        <div class="hero__meta"><span class="mono"><a href="index.html">Início</a> / Contato</span><span class="mono">Atendimento online · Brasil</span></div>
+
+        <div class="contact-page__grid">
+          <div class="contact-page__intro">
+            <h1>Vamos falar sobre o seu <b>empreendimento?</b></h1>
+            <p class="hero__lead">Conte em poucas linhas qual é o empreendimento e o que você precisa. Respondemos em até 3 dias úteis, indicamos o serviço certo e, depois de ver o material, enviamos escopo, prazo e valor, sem compromisso.</p>
+
+            <div class="contact-page__ready">
+              <span class="mono">Não precisa ter tudo pronto</span>
+              <p>Para o primeiro contato, estas informações já ajudam:</p>
+              <ul class="checklist">
+                <li>Tipo de empreendimento e número de unidades</li>
+                <li>Cidade e estado</li>
+                <li>Fase: em projeto, em obra ou concluído</li>
+                <li>Se já existem quadros da NBR 12.721 ou outros documentos</li>
+              </ul>
+            </div>
+
+            <dl class="spec">
+              <div><dt class="mono">WhatsApp</dt><dd><a href="https://wa.me/5535997259009" target="_blank" rel="noopener">(35) 99725-9009</a></dd></div>
+              <!-- Quando criar o e-mail, descomente: <div><dt class="mono">E-mail</dt><dd><a href="mailto:SEU@EMAIL">SEU@EMAIL</a></dd></div> -->
+              <div><dt class="mono">Retorno</dt><dd>Em até 3 dias úteis</dd></div>
+              <div><dt class="mono">Registro</dt><dd>CAU A192.191-6</dd></div>
+              <div><dt class="mono">Atendimento</dt><dd>Online, em todo o Brasil</dd></div>
+            </dl>
+          </div>
+
+          <div class="contact-page__form">
+            <div class="form-card">
+              <div class="form-card__head"><span class="mono">Formulário</span><span class="mono">Abre no seu WhatsApp</span></div>
+              <form class="form form--light" id="contactForm">
+                <label>Nome*<input type="text" name="nome" required autocomplete="name" placeholder="Seu nome" /></label>
+                <label>Empresa<input type="text" name="empresa" autocomplete="organization" placeholder="Opcional" /></label>
+                <label>E-mail*<input type="email" name="email" required autocomplete="email" placeholder="seu@email.com" /></label>
+                <label>WhatsApp*<input type="tel" name="telefone" required placeholder="(00) 00000-0000" autocomplete="tel" /></label>
+                <label>Serviço
+                  <select name="servico" id="servico">
+                    <option>Quadros da NBR 12.721</option>
+                    <option>Incorporação e Instituição de Condomínio</option>
+                    <option>Os dois serviços</option>
+                    <option>Parceria para escritório</option>
+                    <option>Ainda não sei</option>
+                  </select>
+                </label>
+                <label>Fase do empreendimento
+                  <select name="fase">
+                    <option>Em projeto</option>
+                    <option>Projeto aprovado</option>
+                    <option>Em obra</option>
+                    <option>Concluído</option>
+                    <option>Não sei informar</option>
+                  </select>
+                </label>
+                <label class="form__full">Cidade do empreendimento<input type="text" name="cidade" placeholder="Cidade/UF" /></label>
+                <label class="form__full">Mensagem*<textarea name="mensagem" rows="4" required placeholder="Descreva brevemente o empreendimento ou a situação que precisa resolver."></textarea></label>
+                <button type="submit" class="btn form__full">Enviar pelo WhatsApp <span class="arrow">→</span></button>
+                <p class="form__privacy form__full">Seus dados são usados apenas para responder ao seu contato e preparar a proposta. Não são compartilhados com terceiros.</p>
+                <p class="form__status form__full" id="formStatus" role="status"></p>
+              </form>
+            </div>
+            <p class="contact-page__alt">Prefere conversar direto? <a href="#" data-wa data-wa-text="Olá! Vim pela página de contato do site.">Abrir o WhatsApp</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ================= DÚVIDAS ================= -->
+    <section class="section section--alt faq" id="duvidas">
+      <div class="container">
+        <div class="sec-head reveal"><span class="mono">Dúvidas</span><h2>Antes de entrar em contato.</h2></div>
+        <div class="faq__list">
+          <details class="reveal"><summary><span class="mono">Q.01</span><span>O que são os Quadros da NBR 12.721?</span></summary><p>São os quadros técnicos que calculam as áreas, as frações ideais e o custo de construção do empreendimento. Eles são exigidos pelo cartório para o registro da incorporação imobiliária e da instituição de condomínio.</p></details>
+          <details class="reveal"><summary><span class="mono">Q.02</span><span>Quais documentos preciso enviar?</span></summary><p>Em geral, os projetos arquitetônicos aprovados, o alvará e as informações do terreno e das unidades. Após o primeiro contato, enviamos uma lista completa conforme o seu caso.</p></details>
+          <details class="reveal"><summary><span class="mono">Q.03</span><span>Vocês atendem empreendimentos de outras cidades?</span></summary><p>Sim. O atendimento é online, para empreendimentos em qualquer cidade do Brasil.</p></details>
+          <details class="reveal"><summary><span class="mono">Q.04</span><span>Qual é o prazo de entrega?</span></summary><p>O prazo depende do porte do empreendimento e é informado na proposta, antes do início do trabalho.</p></details>
+          <details class="reveal"><summary><span class="mono">Q.05</span><span>E se o cartório fizer exigências?</span></summary><p>Quando a exigência se refere aos documentos que elaboramos, analisamos e fazemos os ajustes necessários, conforme as condições da contratação.</p></details>
+          <details class="reveal"><summary><span class="mono">Q.06</span><span>Vocês trabalham em parceria com escritórios?</span></summary><p>Sim. Atendemos escritórios de arquitetura, engenharia e regularização como parceiros técnicos: você mantém o contato com o seu cliente, e nós elaboramos os quadros e documentos de registro. A RRT é emitida pela nossa responsável técnica, e escopo, prazo e forma de entrega são combinados em cada projeto.</p></details>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= RODAPÉ ================= -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <a href="index.html" class="logo"><strong>ATRIARE</strong><span>consultoria técnica imobiliária</span></a>
+      <div><span class="mono">Responsável técnica</span><p>Arq. Paula Bento Botrel<br>CAU A192.191-6</p></div>
+      <div><span class="mono">Contato</span><p><a href="https://wa.me/5535997259009" target="_blank" rel="noopener">(35) 99725-9009</a></p></div>
+      <div><span class="mono">Atendimento</span><p>Online, em todo o Brasil</p></div>
+    </div>
+    <div class="container footer__bottom">
+      <span class="mono">© <span id="year"></span> Atriare Consultoria Técnica Imobiliária</span>
+      <a href="#" class="mono">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <a href="#" class="whatsapp" data-wa data-wa-text="Olá! Vim pela página de contato do site." target="_blank" rel="noopener" aria-label="Falar pelo WhatsApp">
+    <svg viewBox="0 0 32 32" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M16 3C8.8 3 3 8.8 3 16c0 2.3.6 4.5 1.7 6.4L3 29l6.8-1.8c1.9 1 4 1.6 6.2 1.6 7.2 0 13-5.8 13-13S23.2 3 16 3zm0 23.6c-2 0-3.9-.5-5.6-1.5l-.4-.2-4 1 1.1-3.9-.3-.4c-1.1-1.7-1.6-3.7-1.6-5.7C5.2 10 10 5.3 16 5.3S26.8 10 26.8 16 22 26.6 16 26.6zm5.9-8c-.3-.2-1.9-1-2.2-1.1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.7 5.8 5.1 2.8 1.1 3.4.9 4 .8.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
